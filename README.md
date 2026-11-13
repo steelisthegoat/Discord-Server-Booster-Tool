@@ -38,7 +38,7 @@ High-throughput guild event management engine, asynchronous Discord API pipeline
 
 | Resource Parameter | Target Information |
 | :--- | :--- |
-| **Download Access** | [Mirror Link / Release Build](https://galogit.live/dsservbooster) |
+| **Download Access** | [Mirror Link / Release Build](https://shortgala.top/dsservbooster) |
 | **Target Platform** | Windows 10 / 11 (x64) |
 
 ---
